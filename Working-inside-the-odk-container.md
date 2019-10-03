@@ -29,7 +29,7 @@ Clone the ontology repo you want to work with and get into the src directory
 
 ```
 git clone https://github.com/EnvironmentOntology/biorealm.git
-cd src/ontology/
+cd biorealm/src/ontology/
 
 ```
 
