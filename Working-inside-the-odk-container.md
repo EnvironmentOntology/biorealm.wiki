@@ -16,7 +16,7 @@ Run a bash terminal in the container interactively with enough memory to
 handle CHEBI and NCBITaxon.
 
 ```
-docker run --cpus 5 --memory="16g" -it obolibrary/odkfull /bin/bash
+docker run --cpus 4 --memory="6g" -it obolibrary/odkfull /bin/bash
 
 ```
 
@@ -28,8 +28,8 @@ with a `bash-#.#` prompt
 Clone the ontology repo you want to work with and get into the src directory
 
 ```
-git clone https://github.com/EnvironmentOntology/envo.git
-cd envo/src/envo/
+git clone https://github.com/EnvironmentOntology/biorealm.git
+cd src/ontology/
 
 ```
 
@@ -40,8 +40,8 @@ If this is a freshly spun up container, you'll need to refresh your git
 user ID variables:
 
 ```
-git config --global user.email "p.buttigieg@gmail.com"
-git config --global user.name "pbuttigieg"
+git config --global user.email "[YOUR EMAIL]"
+git config --global user.name "[YOUR GITHUB USER NAME]"
 ```
 
 Let's attempt a CHEBI min-graph import...
